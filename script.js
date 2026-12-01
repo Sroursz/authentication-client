@@ -16,7 +16,7 @@ btnlogin.addEventListener("click", async () => {
 
     try {
 
-        const response = await fetch("https://authentication-server.onrender.com/login",  {
+        const response = await fetch("https://authentication-server-ru8h.onrender.com/login", {
             method: "POST",
 
             headers: {
